@@ -13,7 +13,7 @@ gem 'shirobai', require: false
 gem 'steep'
 gem 'typeprof'
 
-gem 'rubocop-on-rbs', '~> 1.4'
+gem 'rubocop-on-rbs', '~> 2.0'
 gem 'rubocop-rake', '~> 0.7.1'
-gem 'rubocop-rspec', '~> 3.10'
+gem 'rubocop-rspec', '~> 3.11'
 gem 'shirobai-rspec', '>= 2026.0713.1900'
